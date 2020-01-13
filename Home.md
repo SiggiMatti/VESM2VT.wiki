@@ -1,1 +1,1 @@
-* (1 digit 7-segment display)[http://osoyoo.com/2017/07/18/arduino-lesson-one-digit-7-segment-led-display/]
+* [1 digit 7-segment display](http://osoyoo.com/2017/07/18/arduino-lesson-one-digit-7-segment-led-display/)
